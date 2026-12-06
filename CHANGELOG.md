@@ -1,5 +1,13 @@
 # What's new in Popcorn
 
+## v0.1.4 — 2026-12-06
+
+- New: Collections. Group movies together, like a film's parts, and give the group a name. Right-click a movie (or press and hold it on iPhone, iPad and Apple TV), then choose Add to Collection → New Collection…. The movies in a collection are sorted by year. Find your collections under Collections in the sidebar or the tab bar.
+- New: Favorites. Choose Add to Favorites from a movie's or show's menu, and it shows up in a Favorites row on the home screen.
+- New: Mark as Watched and Mark as Unwatched in the same menu. For a show, it marks every episode.
+- Changed: on the Mac, the selected item in the sidebar is now in Popcorn's color instead of the system color.
+- Changed: on iPhone, Settings has moved to the gear button at the top of Home, so the tab bar has room for Collections.
+
 ## v0.1.3 — 2026-12-06
 
 - New: Settings on the Mac is its own window (Popcorn → Settings…, ⌘,), like the other Khalid Khalil apps: General, Server, Library, Appearance and About.
