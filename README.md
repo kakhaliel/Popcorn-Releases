@@ -59,13 +59,13 @@ let you pick another picture, or use one of your own.
 ### Runs quietly in the menu bar
 Close the window and Popcorn keeps serving from the menu bar, ready for other screens at home.
 
-<p align="center"><img src="docs/settings.png" alt="Settings: the server on this Mac"></p>
+<p align="center"><img src="docs/settings.png" width="660" alt="Popcorn Settings on the Mac"></p>
 
 ## Install
 
 1. Open `Popcorn.dmg` and drag **Popcorn** into **Applications**.
 2. Open Popcorn. The first time, macOS says it can't check the app: click **Done**, then go to **System Settings → Privacy & Security** and click **Open Anyway**. (Popcorn is signed ad-hoc, without an Apple Developer ID.)
-3. In **Settings → Server on This Mac**, add your Movies and TV folders. For posters and descriptions, paste a free API key from [themoviedb.org](https://www.themoviedb.org/settings/api).
+3. Open **Popcorn → Settings…** (⌘,). In **Library**, add your Movies and TV folders. For posters and descriptions, paste a free API key from [themoviedb.org](https://www.themoviedb.org/settings/api) in **Server**.
 
 Popcorn lives in the Dock while its window is open, and in the menu bar after you close it. To quit it fully, use **Quit Popcorn** in the menu bar icon's menu.
 

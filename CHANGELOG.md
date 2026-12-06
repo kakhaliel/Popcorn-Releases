@@ -1,5 +1,11 @@
 # What's new in Popcorn
 
+## v0.1.3 — 2026-12-06
+
+- New: Settings on the Mac is its own window (Popcorn → Settings…, ⌘,), like the other Khalid Khalil apps: General, Server, Library, Appearance and About.
+- New: Open at login, so the server is ready when you turn on the TV.
+- Fixed: bold and italic text in reviews showed as raw stars (`**like this**`); it's styled now.
+
 ## v0.1.2 — 2026-12-06
 
 - Fixed: in a wide window, the big picture at the top of the home screen and of a film or show page cut off the top of people's faces. It now grows with the window and keeps the faces in view.
