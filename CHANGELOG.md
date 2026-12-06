@@ -1,5 +1,9 @@
 # What's new in Popcorn
 
+## v0.1.2 — 2026-12-06
+
+- Fixed: in a wide window, the big picture at the top of the home screen and of a film or show page cut off the top of people's faces. It now grows with the window and keeps the faces in view.
+
 ## v0.1.1 — 2026-12-06
 
 - New: Director, Writers (or Created by for a show), Top Cast with photos, and the TMDB rating and reviews on every film and show page. Click a review to read it in full.
