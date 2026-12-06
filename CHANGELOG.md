@@ -1,5 +1,9 @@
 # What's new in Popcorn
 
+## v0.1.1 — 2026-12-06
+
+- New: Director, Writers (or Created by for a show), Top Cast with photos, and the TMDB rating and reviews on every film and show page. Click a review to read it in full.
+
 ## v0.1.0 — 2026-12-06
 
 First release.

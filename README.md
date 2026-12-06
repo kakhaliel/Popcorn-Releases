@@ -48,6 +48,10 @@ small "Up Next" card to cancel it; the home screen offers the next episode of th
 Arabic films and shows get their Arabic titles and descriptions, with their own row on the home screen and an
 All / Arabic / International filter in the library.
 
+### Who made it, and what people think
+Every film and show page lists the director and writers (or the show's creators), the top cast with their
+photos, the TMDB rating and reviews: tap one to read it in full.
+
 ### Fix it by hand
 Wrong match? Use **Edit → Fix Match** to search for the right title. **Change Poster** and **Change Background**
 let you pick another picture, or use one of your own.
