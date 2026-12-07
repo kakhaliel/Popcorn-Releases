@@ -1,5 +1,15 @@
 # What's new in Popcorn
 
+## v0.1.5 — 2026-12-07
+
+- New: filter Movies and Shows by genre, director (or creator for a show) or actor, with the filter button next to sort. Pick a person from a list you can search.
+- New: click an actor's photo or a director's or writer's name on a film or show page to see everything they're in from your library.
+- New: Related Movies on a film's page: its other parts first, then films by the same director, then films with the same actors. Only films in your library.
+- New: a show with more than one season shows a Seasons row, each season with its own poster. Click a season to see its episodes.
+- New: Mark as Watched and Mark as Unwatched for a single episode, or for anything in Continue Watching. Right-click it, or press and hold it on iPhone, iPad and Apple TV.
+- Changed: on a show's page, the reviews are now after the episodes.
+- Note: after updating, the server reads who made and plays in each film and show, and each season's poster, in the background. This can take a few minutes for a big library.
+
 ## v0.1.4 — 2026-12-06
 
 - New: Collections. Group movies together, like a film's parts, and give the group a name. Right-click a movie (or press and hold it on iPhone, iPad and Apple TV), then choose Add to Collection → New Collection…. The movies in a collection are sorted by year. Find your collections under Collections in the sidebar or the tab bar.
