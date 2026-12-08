@@ -1,5 +1,11 @@
 # What's new in Popcorn
 
+## v0.1.6 — 2026-12-08
+
+- New: accounts. Set a password for your server in the Mac's Settings → Accounts, and Popcorn asks everyone to sign in. The Mac that runs the server signs in by itself.
+- New: friends. Add a friend with a name and a password and choose which libraries they see. Each friend gets their own Continue Watching, watched marks and Favorites, and can't edit your library or collections. Turn a friend off or remove them any time.
+- New: Popcorn on iPhone, iPad and Apple TV shows a sign-in screen when the server needs one, and remembers it for each server.
+
 ## v0.1.5 — 2026-12-07
 
 - New: filter Movies and Shows by genre, director (or creator for a show) or actor, with the filter button next to sort. Pick a person from a list you can search.
